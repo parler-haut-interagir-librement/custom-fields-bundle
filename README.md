@@ -1,5 +1,7 @@
 # phil/custom-fields-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/custom-fields-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/custom-fields-bundle)
+
 **Give custom fields a Symfony edit form and Twig display that show each value only to people allowed to see it, with
 schemas from JSON files or your store.**
 
@@ -79,7 +81,7 @@ $builder->add('fields', CustomFieldsType::class, ['schema' => 'course', 'categor
 
 ## Requirements
 
-PHP 8.5 or later and Symfony 8.2 or later. Twig shows the form theme and the values; the Console runs the lint
+PHP 8.5 or later and Symfony 8.2.2 or later. Twig shows the form theme and the values; the Console runs the lint
 command; SecurityBundle decides the permissions.
 
 ## Contributing

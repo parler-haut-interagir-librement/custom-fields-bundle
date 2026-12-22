@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=8b2b99e3ade53d6f8793adc48243a0aa9db53321886d0238c5f091c31df9951d -->
+<!-- phil-dev source-sha256=5dbf7d89de7357403b7eaf19c1b1cd2b76d16cebe9ab5a813986730b8d847b60 -->
 # phil/custom-fields-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/custom-fields-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/custom-fields-bundle)
 
 **Donnez aux champs personnalisés un formulaire d'édition Symfony et un affichage Twig qui montrent chaque valeur
 seulement aux personnes autorisées à la voir, avec des schémas tirés de fichiers JSON ou de votre stockage.**
@@ -83,7 +85,7 @@ $builder->add('fields', CustomFieldsType::class, ['schema' => 'course', 'categor
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente, et Symfony 8.2 ou une version plus récente. Twig produit le rendu du thème du
+PHP 8.5 ou une version plus récente, et Symfony 8.2.2 ou une version plus récente. Twig produit le rendu du thème du
 formulaire et des valeurs ; la Console exécute la commande lint ; SecurityBundle décide des permissions.
 
 ## Contribuer
